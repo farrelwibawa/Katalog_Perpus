@@ -1,0 +1,10 @@
+[
+  { "id": "b001", "title": "Pemrograman JavaScript", "author": "Andi Setiawan", "genre": "Teknologi", "year": 2021 },
+  { "id": "b002", "title": "Sejarah Nusantara", "author": "Rina Kartika", "genre": "Sejarah", "year": 2019 },
+  { "id": "b003", "title": "Dasar-Dasar Desain Grafis", "author": "Budi Santoso", "genre": "Seni", "year": 2020 },
+  { "id": "b004", "title": "Psikologi Remaja", "author": "Dewi Lestari", "genre": "Psikologi", "year": 2018 },
+  { "id": "b005", "title": "Strategi Bisnis Modern", "author": "Fajar Nugroho", "genre": "Bisnis", "year": 2022 },
+  { "id": "b006", "title": "Pemrograman Python", "author": "Yusuf Hadi", "genre": "Teknologi", "year": 2023 },
+  { "id": "b007", "title": "Seni Lukis Kontemporer", "author": "Tari Wulandari", "genre": "Seni", "year": 2021 },
+  { "id": "b008", "title": "Manajemen Waktu", "author": "Eka Prasetya", "genre": "Bisnis", "year": 2020 }
+]

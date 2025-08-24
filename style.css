@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: 'Inter', sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+select {
+  display: block;
+  margin: 0 auto 30px;
+  padding: 10px 15px;
+  font-size: 16px;
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+  border: 1px solid #333;
+  border-radius: 6px;
+}
+
+#bookList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.book-box {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  padding: 16px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.book-box:hover {
+  background-color: #2a2a2a;
+}
+
+.book-box h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #00bcd4;
+}
+
+.book-box p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.book-box strong {
+  color: #ff9800;
+}

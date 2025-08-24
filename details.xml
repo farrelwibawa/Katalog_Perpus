@@ -1,0 +1,42 @@
+<books>
+  <book id="b001">
+    <synopsis>Belajar JavaScript dari dasar hingga mahir.</synopsis>
+    <rating>4.5</rating>
+    <isbn>978-602-1234-567</isbn>
+  </book>
+  <book id="b002">
+    <synopsis>Mengulas sejarah Indonesia dari masa ke masa.</synopsis>
+    <rating>4.8</rating>
+    <isbn>978-602-9876-543</isbn>
+  </book>
+  <book id="b003">
+    <synopsis>Panduan visual dan prinsip desain grafis modern.</synopsis>
+    <rating>4.3</rating>
+    <isbn>978-602-4567-890</isbn>
+  </book>
+  <book id="b004">
+    <synopsis>Memahami perkembangan psikologis remaja secara ilmiah.</synopsis>
+    <rating>4.6</rating>
+    <isbn>978-602-1122-334</isbn>
+  </book>
+  <book id="b005">
+    <synopsis>Strategi bisnis yang relevan di era digital.</synopsis>
+    <rating>4.7</rating>
+    <isbn>978-602-9988-776</isbn>
+  </book>
+  <book id="b006">
+    <synopsis>Langkah-langkah praktis belajar Python untuk pemula.</synopsis>
+    <rating>4.4</rating>
+    <isbn>978-602-3344-221</isbn>
+  </book>
+  <book id="b007">
+    <synopsis>Eksplorasi teknik dan filosofi seni lukis kontemporer.</synopsis>
+    <rating>4.2</rating>
+    <isbn>978-602-7788-990</isbn>
+  </book>
+  <book id="b008">
+    <synopsis>Cara mengelola waktu secara efektif untuk produktivitas tinggi.</synopsis>
+    <rating>4.5</rating>
+    <isbn>978-602-6655-443</isbn>
+  </book>
+</books>
